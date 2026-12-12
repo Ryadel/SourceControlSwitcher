@@ -20,3 +20,14 @@
 *.PDF	 diff=astextplain
 *.rtf	 diff=astextplain
 *.RTF	 diff=astextplain
+
+# Exceptions that must not follow the checkout's line endings:
+# shell scripts run under sh, which rejects CRLF; batch files need CRLF.
+*.sh  text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary types
+*.snk binary
+*.png binary
+*.ico binary

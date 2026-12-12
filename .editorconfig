@@ -1,0 +1,12 @@
+root = true
+
+# No end_of_line here: each checkout keeps its platform's line endings (see .gitattributes).
+# No charset yet: a few files carry a UTF-8 BOM (AssemblyInfo.cs, VSPackage.resx, LICENSE_SCCAS.txt);
+# whether to keep or drop it is left to the maintainer.
+[*]
+
+[*.sh]
+end_of_line = lf
+
+[*.{bat,cmd}]
+end_of_line = crlf
